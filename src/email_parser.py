@@ -13,7 +13,7 @@ def parse_email(message):
     headers = payload.get("headers", [])
 
     sender = _get_header(headers, "From")
-    subject = _get_header(headers, "Subjects")
+    subject = _get_header(headers, "Subject")
     date = _get_header(headers, "Date")
 
     body = ""
