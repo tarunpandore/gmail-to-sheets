@@ -16,7 +16,7 @@ jobs:
           cache: pip
       - run: pip install -r requirements.txt pytest ruff
       - run: ruff check --select F,E9 src tests config.py
-      - run: pytest -v
+      - run: python -m pytest -v
 
   docker-build-and-scan:
     needs: test-and-lint

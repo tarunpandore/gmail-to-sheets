@@ -1,11 +1,6 @@
 import base64
-import sys
-from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
-
-import email_parser
-import state_manager
+from src import email_parser, state_manager
 
 
 def _b64(text: str) -> str:
